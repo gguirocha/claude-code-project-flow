@@ -1,0 +1,13 @@
+{
+  "name": "project-flow",
+  "owner": { "name": "Guilherme Rocha" },
+  "metadata": { "description": "Stage-gated delivery workflow for Claude Code" },
+  "plugins": [
+    {
+      "name": "project-flow",
+      "source": "./",
+      "description": "project-flow skill + guard-secrets hook",
+      "version": "1.0.0"
+    }
+  ]
+}

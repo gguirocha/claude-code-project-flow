@@ -1,0 +1,9 @@
+{
+  "name": "project-flow",
+  "version": "1.0.0",
+  "description": "Stage-gated delivery for Claude Code: intake question, preflight, PRD, gates G1-G4, independent reviews, security pass, first-real-use check and a secrets guard hook.",
+  "author": { "name": "Guilherme Rocha", "url": "https://github.com/gguirocha" },
+  "repository": "https://github.com/gguirocha/claude-code-project-flow",
+  "license": "MIT",
+  "keywords": ["claude-code", "plugin", "skills", "hooks", "project-management", "agents", "sdlc"]
+}
